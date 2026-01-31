@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}My Projects - Hounliho Jaurex Samson{% endblock %}
+
+{% block content %}
+<!-- Projects Header -->
+<header class="bg-primary text-white py-5">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">My Projects</h1>
+        <p class="lead">Explore my latest work and personal projects</p>
+    </div>
+</header>
+
+<!-- Projects Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Currency Converter Project -->
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="{% static 'images/currencyconverter.png' %}" class="card-img-top" alt="Currency Converter" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h3 class="h4">Currency Converter</h3>
+                        <p class="card-text">A responsive web application that allows users to convert between different currencies using real-time exchange rates. Built with modern web technologies.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary me-1 mb-1">HTML5</span>
+                            <span class="badge bg-info me-1 mb-1">CSS3</span>
+                            <span class="badge bg-warning me-1 mb-1">JavaScript</span>
+                            <span class="badge bg-success me-1 mb-1">API Integration</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="https://rexatrom.github.io/Currency-Converter-JavaScript-Project/" class="btn btn-primary flex-grow-1" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt me-2"></i>Live Demo
+                            </a>
+                            <a href="https://github.com/reXatrom/Currency-Converter-JavaScript-Project" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github me-2"></i>Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Critic's Corner Movie Hub Project -->
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="{% static 'images/moviehub.png' %}" class="card-img-top" alt="Critic's Corner Movie Hub" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h3 class="h4">Critic's Corner Movie Hub</h3>
+                        <p class="card-text">A comprehensive movie review platform featuring user ratings, reviews, and movie details. Built with modern web technologies and responsive design.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary me-1 mb-1">HTML5</span>
+                            <span class="badge bg-info me-1 mb-1">CSS3</span>
+                            <span class="badge bg-warning me-1 mb-1">JavaScript</span>
+                            <span class="badge bg-success me-1 mb-1">API Integration</span>
+                            <span class="badge bg-danger me-1 mb-1">Responsive Design</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="https://rexatrom.github.io/Final-Project-Critic-s_Corner_Movie_Hub/" class="btn btn-primary flex-grow-1" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt me-2"></i>Live Demo
+                            </a>
+                            <a href="https://github.com/reXatrom/Final-Project-Critic-s_Corner_Movie_Hub" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github me-2"></i>Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Placeholder 2 -->
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body d-flex flex-column justify-content-center" style="min-height: 300px;">
+                        <div class="mb-3">
+                            <i class="fas fa-lightbulb fa-4x text-muted"></i>
+                        </div>
+                        <h3>Your Project Here</h3>
+                        <p class="text-muted">Have an idea? Let's work together to bring it to life!</p>
+                        <a href="#contact" class="btn btn-outline-primary mt-3">
+                            <i class="fas fa-paper-plane me-2"></i>Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

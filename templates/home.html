@@ -1,0 +1,150 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home - My Portfolio{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<header class="hero-section min-vh-100 d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">Hi, I'm <span class="text-primary">Hounliho Jaurex Samson</span></h1>
+                <h2 class="h3 mb-4">Web Developer & Designer</h2>
+                <p class="lead mb-4">I create beautiful, responsive websites and web applications with modern technologies.</p>
+                <div class="d-flex gap-3">
+                    <a href="#projects" class="btn btn-primary btn-lg px-4">View My Work</a>
+                    <a href="#contact" class="btn btn-outline-primary btn-lg px-4">Contact Me</a>
+                </div>
+            </div>
+            <div class="col-lg-6 d-none d-lg-flex align-items-center justify-content-center">
+                <div class="profile-image-container">
+                    <img 
+                        src="{% static 'images/Samson1.jpg' %}" 
+                        alt="Samson - Web Developer" 
+                        class="img-fluid rounded-circle shadow-lg"
+                        style="max-width: 350px; border: 5px solid white;"
+                    >
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- About Section -->
+<section id="about" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">About Me</h2>
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <p class="lead">
+                    Hello! I'm a passionate web developer with expertise in creating beautiful and functional websites. 
+                    I love turning ideas into reality through code and design.
+                </p>
+                <p>
+                    With a strong foundation in Python, JavaScript, and modern web technologies, I build responsive 
+                    and user-friendly web applications that provide great user experiences.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">My Skills</h2>
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-code fa-3x text-primary mb-3"></i>
+                        <h4>Web Development</h4>
+                        <p>HTML, CSS, JavaScript, Python, Django</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+                        <h4>Design</h4>
+                        <p>UI/UX Design, Responsive Design, Bootstrap</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fas fa-database fa-3x text-primary mb-3"></i>
+                        <h4>Database</h4>
+                        <p>SQL, PostgreSQL, SQLite</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">My Projects</h2>
+        <div class="row">
+            <!-- Currency Converter Project -->
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100">
+                    <img src="{% static 'images/currencyconverter.png' %}" class="card-img-top" alt="Currency Converter" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h3 class="h4">Currency Converter</h3>
+                        <p class="card-text">A responsive web application that allows users to convert between different currencies using real-time exchange rates. Built with HTML, CSS, and JavaScript.</p>
+                        <div class="d-flex gap-2">
+                            <a href="https://rexatrom.github.io/Currency-Converter-JavaScript-Project/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Live Demo</a>
+                            <a href="https://github.com/reXatrom/Currency-Converter-JavaScript-Project" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Critic's Corner Movie Hub Project -->
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100">
+                    <img src="{% static 'images/moviehub.png' %}" class="card-img-top" alt="Critic's Corner Movie Hub" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h3 class="h4">Critic's Corner Movie Hub</h3>
+                        <p class="card-text">A movie review platform where users can browse, search, and review movies. Built with modern web technologies to provide an interactive movie database experience.</p>
+                        <div class="d-flex gap-2">
+                            <a href="https://rexatrom.github.io/Final-Project-Critic-s_Corner_Movie_Hub/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Live Demo</a>
+                            <a href="https://github.com/reXatrom/Final-Project-Critic-s_Corner_Movie_Hub" class="btn btn-outline-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Get In Touch</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <form>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
